@@ -11,7 +11,7 @@ class Config:
     
     # Population parameters
     MU = 25  # Minimum subpopulation size
-    LAMBDA_RATIO = 0.5  # λ = μ * LAMBDA_RATIO
+    LAMBDA_RATIO = 0.5  
     ELITE_FRACTION = 0.06  # Fraction of elite individuals
     
     # BRKGA parameters for packing
@@ -19,7 +19,7 @@ class Config:
     MUTANT_PROB = 0.10  # Probability for random mutant
     
     # Education parameters
-    EDUCATION_PROB = 1.0  # Always educate
+    EDUCATION_PROB = 1.0  
     REPAIR_PROB = 0.5  # Probability to repair infeasible solutions
     
     # Tour improvement
@@ -27,8 +27,8 @@ class Config:
     SWAP_ITERATIONS = 20
     
     # Bias adaptation
-    BIAS_UPDATE_INTERVAL = 50  # Update bias every N generations
-    BIAS_LEARNING_RATE = 0.2  # How fast to adapt bias
+    BIAS_UPDATE_INTERVAL = 50  
+    BIAS_LEARNING_RATE = 0.2  
     
     # Penalty management
     INITIAL_PENALTY_Q = 1.0
@@ -40,9 +40,9 @@ class Config:
     DIVERSIFICATION_INTERVAL = 150
     MAX_TIME_MINUTES = 30
     
-    # Output
-    TABLE_FILENAME = "hgsadc_brkga_results.png"
-    CONVERGENCE_FILENAME = "hgsadc_brkga_convergence.png"
+    # # Output
+    # TABLE_FILENAME = "hgsadc_brkga_results.png"
+    # CONVERGENCE_FILENAME = "hgsadc_brkga_convergence.png"
 
 
 class Individual:
@@ -1022,7 +1022,7 @@ def save_plots(results):
 
 from datetime import datetime
 import csv
-def init_results_csv(out_dir="results"):
+def init_results_csv(out_dir="E:\iit k\Projects\LLM heuristics GA\results"):
     os.makedirs(out_dir, exist_ok=True)
     timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
     path = os.path.join(out_dir, f"results_{timestamp}.csv")
@@ -1232,8 +1232,8 @@ def validate_brkga_ttp_solution(instance, individual, bias_vector, tol=1e-6):
 
 
 if __name__ == "__main__":
-    INSTANCE_ROOT = "instances/city100"          # <- contains city100/
-    BKS_CSV = "bks_instances.csv"
+    INSTANCE_ROOT = "E:\iit k\Projects\LLM heuristics GA\instances\city100"          
+    BKS_CSV = "E:\iit k\Projects\LLM heuristics GA\codes\bks_instances.csv"
 
     results = run_experiments(INSTANCE_ROOT, BKS_CSV)
     print("\n[DONE] All experiments completed!")
