@@ -2,13 +2,13 @@
 Traveling Thief Problem Solver (Use `src/` Only)
 
 This repository contains multiple implementations.  
-✅ The **only version you should use is inside the `src/` folder.**
+The **optimal version you should use is inside the `src/` folder.**
 
 Everything below explains exactly how to run it.
 
 ---
 
-# 📁 Project Structure
+# Project Structure
 
 After cloning:
 
@@ -35,9 +35,9 @@ Ignore everything except `src/`.
 
 ---
 
-# 🚀 How to Run
+# How to Run
 
-## 1️⃣ Clone the Repository
+## Clone the Repository
 
 ```bash
 git clone https://github.com/Vivek280404/LLM-Driven-Heuristics
