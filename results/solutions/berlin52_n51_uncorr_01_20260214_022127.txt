@@ -1,0 +1,87 @@
+======================================================================
+HGSADC-BRKGA-TTP SOLUTION
+======================================================================
+
+[INSTANCE INFORMATION]
+Instance Name: berlin52_n51_uncorr_01.ttp
+Number of Cities: 52
+Number of Items: 51
+Knapsack Capacity: 2245
+Min Speed: 0.1
+Max Speed: 1.0
+Renting Ratio: 0.53
+
+[SOLUTION QUALITY]
+Objective Value: 1965.98
+Profit: 7854.00
+Travel Time: 11109.47
+Travel Cost: 5888.02
+Total Weight: 2117.00 / 2245
+Capacity Utilization: 94.30%
+Items Selected: 12 / 51
+Feasible: True
+Runtime: 137.01 seconds
+
+[TOUR]
+Tour length: 52 cities
+Tour sequence (city indices):
+  11   52   14   13   47   26   27   28   12   51   33   43   10    9    8   41   19   45   32    1
+  22   31   18    3   17   21   23   20   50   44   34   35   36   49   39   40   37   38   48   24
+   5   15    6    4   25   46   16   29   30   42    7    2
+
+[PACKING PLAN]
+Number of items selected: 12
+Selected items (format: item_id | profit | weight | assigned_city):
+----------------------------------------------------------------------
+
+City 2:
+  Item     0 | Profit:   119.00 | Weight:     1.00
+
+City 4:
+  Item     2 | Profit:   997.00 | Weight:   367.00
+
+City 8:
+  Item     6 | Profit:   730.00 | Weight:   122.00
+
+City 16:
+  Item    14 | Profit:   331.00 | Weight:   123.00
+
+City 19:
+  Item    17 | Profit:   427.00 | Weight:    47.00
+
+City 24:
+  Item    22 | Profit:   838.00 | Weight:   100.00
+
+City 30:
+  Item    28 | Profit:    99.00 | Weight:   101.00
+
+City 34:
+  Item    32 | Profit:   975.00 | Weight:   240.00
+
+City 37:
+  Item    35 | Profit:   584.00 | Weight:    31.00
+
+City 42:
+  Item    40 | Profit:   898.00 | Weight:   410.00
+
+City 49:
+  Item    47 | Profit:   867.00 | Weight:   371.00
+
+City 52:
+  Item    50 | Profit:   989.00 | Weight:   204.00
+----------------------------------------------------------------------
+Total Profit: 7854.00
+Total Weight: 2117.00
+
+[BRKGA RANDOM KEYS]
+Random keys for packing (values in [0,1]):
+0.188950 1.000000 0.291219 0.504397 0.374668 0.252433 0.722673 0.433347 0.373219 0.435458
+0.815794 0.449057 0.982805 0.473819 0.368714 0.375069 0.772301 0.679247 0.126681 0.242392
+0.462516 0.420340 0.707606 0.711577 0.043418 0.106687 0.000000 0.000000 0.369575 0.378286
+0.242636 0.196599 1.000000 0.036521 0.444309 0.420437 0.773821 0.108543 0.342134 0.748505
+0.703604 0.169831 0.079105 0.387506 0.474224 0.475560 0.820352 1.000000 0.712596 0.918988
+0.623639
+
+======================================================================
+END OF SOLUTION FILE
+======================================================================

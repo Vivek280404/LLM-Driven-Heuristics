@@ -1,0 +1,63 @@
+======================================================================
+HGSADC-BRKGA-TTP SOLUTION
+======================================================================
+
+[INSTANCE INFORMATION]
+Instance Name: berlin52_n51_uncorr-similar-weights_01.ttp
+Number of Cities: 52
+Number of Items: 51
+Knapsack Capacity: 4659
+Min Speed: 0.1
+Max Speed: 1.0
+Renting Ratio: 0.21
+
+[SOLUTION QUALITY]
+Objective Value: 1768.35
+Profit: 3692.00
+Travel Time: 9160.23
+Travel Cost: 1923.65
+Total Weight: 4018.00 / 4659
+Capacity Utilization: 86.24%
+Items Selected: 4 / 51
+Feasible: True
+Runtime: 183.58 seconds
+
+[TOUR]
+Tour length: 52 cities
+Tour sequence (city indices):
+  17    3   18   31   21   23   20   50   44   34   35   36   49    1   22   32   45   19   41    8
+   9   10   43   33   51   11   52   13   14   47   26   27   28   12   25    4    6   15    5   24
+  48   38   40   39   37   46   16   29   30   42    7    2
+
+[PACKING PLAN]
+Number of items selected: 4
+Selected items (format: item_id | profit | weight | assigned_city):
+----------------------------------------------------------------------
+
+City 7:
+  Item     5 | Profit:   874.00 | Weight:  1001.00
+
+City 14:
+  Item    12 | Profit:  1000.00 | Weight:  1006.00
+
+City 29:
+  Item    27 | Profit:   937.00 | Weight:  1007.00
+
+City 39:
+  Item    37 | Profit:   881.00 | Weight:  1004.00
+----------------------------------------------------------------------
+Total Profit: 3692.00
+Total Weight: 4018.00
+
+[BRKGA RANDOM KEYS]
+Random keys for packing (values in [0,1]):
+0.262053 0.784584 0.872178 0.144761 0.728226 0.802225 0.724688 0.255586 0.444541 0.710996
+0.508106 0.694439 0.918668 0.596793 0.594561 0.046295 0.085179 0.949048 0.897766 0.137638
+0.638202 0.274454 0.000000 0.238142 0.807672 0.249482 0.579332 0.545150 0.055685 0.390704
+0.261383 0.489596 0.569609 0.903835 0.947586 0.709025 0.265596 0.780193 0.225326 0.307769
+0.992165 0.680603 0.328070 0.733899 0.746525 0.962522 0.034469 0.254610 0.962158 0.188565
+0.164520
+
+======================================================================
+END OF SOLUTION FILE
+======================================================================

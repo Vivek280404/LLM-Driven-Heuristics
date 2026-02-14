@@ -1,0 +1,93 @@
+======================================================================
+HGSADC-BRKGA-TTP SOLUTION
+======================================================================
+
+[INSTANCE INFORMATION]
+Instance Name: berlin52_n51_bounded-strongly-corr_01.ttp
+Number of Cities: 52
+Number of Items: 51
+Knapsack Capacity: 4046
+Min Speed: 0.1
+Max Speed: 1.0
+Renting Ratio: 0.31
+
+[SOLUTION QUALITY]
+Objective Value: 4234.40
+Profit: 6936.00
+Travel Time: 8714.85
+Travel Cost: 2701.60
+Total Weight: 3936.00 / 4046
+Capacity Utilization: 97.28%
+Items Selected: 14 / 51
+Feasible: True
+Runtime: 210.23 seconds
+
+[TOUR]
+Tour length: 52 cities
+Tour sequence (city indices):
+  29   16   46   44   34   35   36   39   40   37   38   48   24    5   15    6    4   25   12   28
+  27   26   47   13   14   52   11   51   33   43   10    9    8   41   19   45   32   49    1   22
+  31   18    3   17   21   23   20   50   30   42    7    2
+
+[PACKING PLAN]
+Number of items selected: 14
+Selected items (format: item_id | profit | weight | assigned_city):
+----------------------------------------------------------------------
+
+City 2:
+  Item     0 | Profit:   101.00 | Weight:     1.00
+
+City 3:
+  Item     1 | Profit:   202.00 | Weight:     2.00
+
+City 4:
+  Item     2 | Profit:   404.00 | Weight:     4.00
+
+City 5:
+  Item     3 | Profit:   202.00 | Weight:     2.00
+
+City 7:
+  Item     5 | Profit:  1992.00 | Weight:  1792.00
+
+City 19:
+  Item    17 | Profit:   222.00 | Weight:   122.00
+
+City 20:
+  Item    18 | Profit:   444.00 | Weight:   244.00
+
+City 21:
+  Item    19 | Profit:   888.00 | Weight:   488.00
+
+City 22:
+  Item    20 | Profit:   666.00 | Weight:   366.00
+
+City 30:
+  Item    28 | Profit:   563.00 | Weight:   463.00
+
+City 44:
+  Item    42 | Profit:   223.00 | Weight:   123.00
+
+City 50:
+  Item    48 | Profit:   147.00 | Weight:    47.00
+
+City 51:
+  Item    49 | Profit:   294.00 | Weight:    94.00
+
+City 52:
+  Item    50 | Profit:   588.00 | Weight:   188.00
+----------------------------------------------------------------------
+Total Profit: 6936.00
+Total Weight: 3936.00
+
+[BRKGA RANDOM KEYS]
+Random keys for packing (values in [0,1]):
+0.362021 0.725549 0.418472 0.913458 0.233623 0.555680 0.214216 0.415677 0.020203 0.317049
+0.669463 0.119209 0.908025 0.192828 0.000000 0.454986 0.016078 0.872297 0.745231 0.637509
+0.719740 0.294933 0.545256 0.634535 0.695431 0.947132 0.961229 0.628449 0.417010 0.190445
+0.000000 0.518847 1.000000 0.571227 0.798121 0.197774 0.171223 0.741901 0.327896 0.567883
+0.482998 0.274956 0.985388 0.526299 0.522256 0.304519 0.923513 0.131123 0.627888 0.896453
+0.834605
+
+======================================================================
+END OF SOLUTION FILE
+======================================================================

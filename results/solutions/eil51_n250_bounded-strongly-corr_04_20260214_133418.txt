@@ -1,0 +1,282 @@
+======================================================================
+HGSADC-BRKGA-TTP SOLUTION
+======================================================================
+
+[INSTANCE INFORMATION]
+Instance Name: eil51_n250_bounded-strongly-corr_04.ttp
+Number of Cities: 51
+Number of Items: 250
+Knapsack Capacity: 90664
+Min Speed: 0.1
+Max Speed: 1.0
+Renting Ratio: 115.4
+
+[SOLUTION QUALITY]
+Objective Value: 41356.06
+Profit: 116103.00
+Travel Time: 647.72
+Travel Cost: 74746.94
+Total Weight: 90603.00 / 90664
+Capacity Utilization: 99.93%
+Items Selected: 122 / 250
+Feasible: True
+Runtime: 133.58 seconds
+
+[TOUR]
+Tour length: 51 cities
+Tour sequence (city indices):
+  36   35   20    3   22   28   31    8   26    7   43   24   23   48    6   14   25   13   18    4
+  17   37   47   12   46   51   27    1   32   11   38    5   49    9   50   16    2   29   21   34
+  30   10   39   33   45   15   44   42   19   41   40
+
+[PACKING PLAN]
+Number of items selected: 122
+Selected items (format: item_id | profit | weight | assigned_city):
+----------------------------------------------------------------------
+
+City 2:
+  Item    50 | Profit:   588.00 | Weight:   188.00
+  Item     0 | Profit:   101.00 | Weight:     1.00
+  Item   100 | Profit:   680.00 | Weight:   480.00
+  Item   150 | Profit:  1216.00 | Weight:   816.00
+
+City 3:
+  Item     1 | Profit:   202.00 | Weight:     2.00
+  Item   151 | Profit:   608.00 | Weight:   408.00
+
+City 4:
+  Item     2 | Profit:   404.00 | Weight:     4.00
+
+City 5:
+  Item   103 | Profit:  1044.00 | Weight:   744.00
+  Item     3 | Profit:   202.00 | Weight:     2.00
+
+City 7:
+  Item    55 | Profit:   239.00 | Weight:   139.00
+  Item   105 | Profit:   131.00 | Weight:    31.00
+
+City 8:
+  Item   106 | Profit:   262.00 | Weight:    62.00
+
+City 9:
+  Item    57 | Profit:   694.00 | Weight:   494.00
+  Item   157 | Profit:   652.00 | Weight:   452.00
+  Item     7 | Profit:   467.00 | Weight:   367.00
+  Item   107 | Profit:   131.00 | Weight:    31.00
+
+City 10:
+  Item    58 | Profit:  1388.00 | Weight:   988.00
+  Item   158 | Profit:  1304.00 | Weight:   904.00
+  Item   108 | Profit:   713.00 | Weight:   613.00
+  Item     8 | Profit:   934.00 | Weight:   734.00
+  Item   208 | Profit:   490.00 | Weight:   390.00
+
+City 11:
+  Item    59 | Profit:  1041.00 | Weight:   741.00
+  Item   159 | Profit:   326.00 | Weight:   226.00
+  Item   209 | Profit:   241.00 | Weight:   141.00
+  Item     9 | Profit:  1868.00 | Weight:  1468.00
+
+City 12:
+  Item   160 | Profit:   652.00 | Weight:   452.00
+  Item    60 | Profit:   311.00 | Weight:   211.00
+  Item   210 | Profit:   482.00 | Weight:   282.00
+
+City 13:
+  Item   211 | Profit:   723.00 | Weight:   423.00
+  Item    61 | Profit:   622.00 | Weight:   422.00
+
+City 14:
+  Item   212 | Profit:   211.00 | Weight:   111.00
+  Item    62 | Profit:  1244.00 | Weight:   844.00
+
+City 15:
+  Item   213 | Profit:   422.00 | Weight:   222.00
+  Item    13 | Profit:  1426.00 | Weight:  1226.00
+  Item   113 | Profit:  1962.00 | Weight:  1762.00
+  Item   163 | Profit:  1274.00 | Weight:  1074.00
+  Item    63 | Profit:   933.00 | Weight:   633.00
+
+City 16:
+  Item    64 | Profit:   200.00 | Weight:   100.00
+  Item   214 | Profit:   844.00 | Weight:   444.00
+  Item   164 | Profit:  2548.00 | Weight:  2148.00
+
+City 17:
+  Item   165 | Profit:   212.00 | Weight:   112.00
+  Item   215 | Profit:   633.00 | Weight:   333.00
+  Item    65 | Profit:   400.00 | Weight:   200.00
+
+City 18:
+  Item   166 | Profit:   212.00 | Weight:   112.00
+  Item    66 | Profit:   800.00 | Weight:   400.00
+
+City 19:
+  Item   217 | Profit:  1376.00 | Weight:  1176.00
+  Item   117 | Profit:  1868.00 | Weight:  1468.00
+  Item    67 | Profit:   200.00 | Weight:   100.00
+  Item   167 | Profit:  1059.00 | Weight:   959.00
+  Item    17 | Profit:   222.00 | Weight:   122.00
+
+City 20:
+  Item    18 | Profit:   444.00 | Weight:   244.00
+
+City 21:
+  Item    69 | Profit:  1454.00 | Weight:  1254.00
+  Item    19 | Profit:   888.00 | Weight:   488.00
+  Item   219 | Profit:   106.00 | Weight:     6.00
+
+City 22:
+  Item    20 | Profit:   666.00 | Weight:   366.00
+  Item   220 | Profit:   106.00 | Weight:     6.00
+
+City 23:
+  Item   221 | Profit:   255.00 | Weight:   155.00
+
+City 24:
+  Item   222 | Profit:   510.00 | Weight:   310.00
+
+City 25:
+  Item   223 | Profit:  1020.00 | Weight:   620.00
+
+City 26:
+  Item   224 | Profit:   765.00 | Weight:   465.00
+  Item   124 | Profit:   257.00 | Weight:   157.00
+
+City 27:
+  Item   125 | Profit:   514.00 | Weight:   314.00
+
+City 28:
+  Item   126 | Profit:  1028.00 | Weight:   628.00
+
+City 29:
+  Item    27 | Profit:  1126.00 | Weight:   926.00
+  Item    77 | Profit:  1150.00 | Weight:   950.00
+  Item   127 | Profit:   771.00 | Weight:   471.00
+
+City 30:
+  Item    28 | Profit:   563.00 | Weight:   463.00
+  Item   228 | Profit:  1646.00 | Weight:  1446.00
+  Item   178 | Profit:  2086.00 | Weight:  1886.00
+  Item    78 | Profit:  2300.00 | Weight:  1900.00
+
+City 32:
+  Item   180 | Profit:   179.00 | Weight:    79.00
+
+City 33:
+  Item   131 | Profit:  1144.00 | Weight:   944.00
+  Item    81 | Profit:  4148.00 | Weight:  3748.00
+  Item    31 | Profit:  1378.00 | Weight:  1178.00
+  Item   181 | Profit:   179.00 | Weight:    79.00
+  Item   231 | Profit:  3292.00 | Weight:  2892.00
+
+City 34:
+  Item   132 | Profit:  1716.00 | Weight:  1416.00
+  Item    82 | Profit:  1037.00 | Weight:   937.00
+  Item    32 | Profit:   425.00 | Weight:   325.00
+
+City 35:
+  Item    83 | Profit:   201.00 | Weight:   101.00
+
+City 36:
+  Item    84 | Profit:   402.00 | Weight:   202.00
+
+City 37:
+  Item    85 | Profit:   804.00 | Weight:   404.00
+
+City 38:
+  Item    86 | Profit:   402.00 | Weight:   202.00
+
+City 39:
+  Item   237 | Profit:  1858.00 | Weight:  1658.00
+  Item    87 | Profit:   381.00 | Weight:   281.00
+  Item   187 | Profit:  2094.00 | Weight:  1894.00
+  Item    37 | Profit:  2200.00 | Weight:  2000.00
+  Item   137 | Profit:   875.00 | Weight:   775.00
+
+City 40:
+  Item   188 | Profit:  1047.00 | Weight:   947.00
+  Item   238 | Profit:  3716.00 | Weight:  3316.00
+  Item    88 | Profit:   762.00 | Weight:   562.00
+  Item    38 | Profit:  4400.00 | Weight:  4000.00
+  Item   138 | Profit:   471.00 | Weight:   371.00
+
+City 41:
+  Item   239 | Profit:   929.00 | Weight:   829.00
+  Item   139 | Profit:   942.00 | Weight:   742.00
+  Item    39 | Profit:   876.00 | Weight:   776.00
+  Item   189 | Profit:   961.00 | Weight:   861.00
+  Item    89 | Profit:  1524.00 | Weight:  1124.00
+
+City 42:
+  Item    90 | Profit:   762.00 | Weight:   562.00
+  Item   140 | Profit:  1884.00 | Weight:  1484.00
+  Item   240 | Profit:   587.00 | Weight:   487.00
+  Item    40 | Profit:  1752.00 | Weight:  1552.00
+  Item   190 | Profit:  1922.00 | Weight:  1722.00
+
+City 44:
+  Item    92 | Profit:  1702.00 | Weight:  1502.00
+  Item    42 | Profit:   223.00 | Weight:   123.00
+  Item   142 | Profit:   874.00 | Weight:   674.00
+  Item   242 | Profit:  1174.00 | Weight:   974.00
+  Item   192 | Profit:  2883.00 | Weight:  2583.00
+
+City 45:
+  Item    93 | Profit:  3404.00 | Weight:  3004.00
+  Item   143 | Profit:   437.00 | Weight:   337.00
+  Item   243 | Profit:   690.00 | Weight:   590.00
+  Item    43 | Profit:   456.00 | Weight:   356.00
+
+City 46:
+  Item    44 | Profit:   405.00 | Weight:   305.00
+
+City 49:
+  Item   247 | Profit:   470.00 | Weight:   370.00
+  Item    47 | Profit:   405.00 | Weight:   305.00
+
+City 50:
+  Item   248 | Profit:   940.00 | Weight:   740.00
+  Item    98 | Profit:   340.00 | Weight:   240.00
+  Item   148 | Profit:   304.00 | Weight:   204.00
+  Item    48 | Profit:   147.00 | Weight:    47.00
+
+City 51:
+  Item   149 | Profit:   608.00 | Weight:   408.00
+  Item    99 | Profit:   680.00 | Weight:   480.00
+  Item    49 | Profit:   294.00 | Weight:    94.00
+----------------------------------------------------------------------
+Total Profit: 116103.00
+Total Weight: 90603.00
+
+[BRKGA RANDOM KEYS]
+Random keys for packing (values in [0,1]):
+0.631004 0.966396 0.588583 0.507765 0.497743 0.061041 0.229144 0.631206 0.468127 0.382227
+0.793020 0.606490 0.598906 0.547176 0.001709 0.706196 0.245634 0.275385 0.797295 0.930962
+0.918357 0.211414 0.828528 0.790971 0.680717 0.632201 0.303657 0.840113 0.927697 0.565151
+0.000000 0.628468 0.265521 0.310714 0.914758 0.227543 0.000000 0.274998 0.856864 0.607673
+0.636171 0.653825 0.946272 0.372839 0.438224 0.647569 0.850571 0.738314 0.256270 0.646350
+0.731119 0.429413 0.534169 0.459613 0.785837 0.762890 0.054637 0.765266 0.862996 0.889379
+0.980280 0.774625 0.312922 0.306866 0.736022 0.327222 0.620525 0.605850 1.000000 0.963435
+0.003725 0.000000 0.033861 1.000000 0.227337 0.487788 0.389849 0.765454 0.472943 0.631808
+0.645338 0.758612 0.619320 0.538236 0.268850 0.948349 0.324414 0.433448 0.894203 0.294309
+0.946682 0.431800 1.000000 0.701544 0.024703 0.721146 0.774078 0.220303 0.715699 0.769791
+0.629723 0.158725 0.259219 0.757473 0.049982 0.081457 0.399226 0.492522 0.799129 0.607243
+0.861637 0.547419 0.954476 0.377276 0.613811 0.189326 0.460411 0.793678 0.328566 0.243657
+0.151350 0.665854 0.732918 0.069052 0.623163 0.861909 0.431002 0.255166 0.059155 0.003388
+0.000000 1.000000 0.930775 0.000000 0.412472 0.144404 0.136335 0.251746 0.528787 0.686828
+0.842527 0.327960 0.736905 0.598573 0.525401 0.076385 0.330693 0.700167 0.499885 0.919606
+0.512809 0.560136 0.219211 0.216378 0.160671 0.613595 0.204850 0.763057 0.804197 0.748633
+0.996634 0.480269 0.796373 0.377189 0.411908 0.781317 0.668845 0.527594 0.155499 0.554144
+0.514894 0.228421 0.768531 0.250674 0.885890 0.098886 0.720237 0.280930 0.756461 0.700466
+0.839066 0.625808 0.333830 0.212698 0.270963 0.192422 0.549985 0.386024 0.922948 0.417584
+0.417318 0.299767 0.247801 0.065450 0.534630 0.862485 0.199754 0.377780 0.560848 0.914190
+0.070064 1.000000 0.879555 0.438906 0.499774 0.053014 0.615257 0.215835 0.331100 0.609594
+0.793990 0.995877 0.572619 0.628771 0.430173 0.478301 0.563259 0.969600 0.093773 0.333597
+0.555830 0.351494 0.652093 0.772064 0.705384 0.132577 0.135097 0.146126 0.876389 0.628592
+0.204895 0.272421 0.349544 0.133390 1.000000 0.281350 0.039023 0.500240 0.905395 0.780017
+0.704432 0.750184 0.636216 0.399496 0.587285 0.015155 0.004758 0.745515 0.788204 0.565049
+
+======================================================================
+END OF SOLUTION FILE
+======================================================================
