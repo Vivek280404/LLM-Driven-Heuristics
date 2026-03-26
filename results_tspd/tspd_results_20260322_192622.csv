@@ -1,0 +1,1 @@
+instance,makespan,bks,gap_percent,n_customers,n_drones,n_truck,n_ops,runtime_sec,validity_check,tour_sequence,drone_customers,truck_customers,truck_route,drone_operations

@@ -1,0 +1,2 @@
+instance,makespan,bks,gap_percent,n_customers,n_drones,n_truck,n_ops,runtime_sec,validity_check,tour_sequence,drone_customers,truck_customers,truck_route,drone_operations
+20140810T123437v1,44.3761,NA,NA,9,1,8,1,87.10,True,8 4 2 9 3 1 7 5 6,3,1 2 4 5 6 7 8 9,0 8 4 2 9 1 7 5 6 0,(0 3 1)
